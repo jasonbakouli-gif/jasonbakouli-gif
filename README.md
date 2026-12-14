@@ -1,6 +1,6 @@
 ## A calmer moving checklist
 
-I like keeping a move simple and organised, one room at a time. This is the checklist I come back to when planning a move:
+I like keeping a [move](https://rmmovingexpress.com/moving-company-christchurch/) simple and organised, one room at a time. This is the checklist I come back to when planning a move:
 
 ### Before packing
 
