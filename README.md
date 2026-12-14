@@ -1,16 +1,30 @@
-## Hi there 👋
+## A calmer moving checklist
 
-<!--
-**jasonbakouli-gif/jasonbakouli-gif** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I like keeping a move simple and organised, one room at a time. This is the checklist I come back to when planning a move:
 
-Here are some ideas to get you started:
+### Before packing
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Sort each room into keep, donate, and discard piles
+- Measure large furniture and doorways
+- Gather sturdy boxes, tape, labels, and packing paper
+
+### While packing
+
+- Pack heavy items in small boxes
+- Wrap fragile items individually and fill empty gaps
+- Label every box with its room and contents
+- Keep documents, chargers, medication, and valuables with you
+
+### Moving day
+
+- Pack a first-night box with bedding, toiletries, snacks, and basic tools
+- Photograph cable setups before unplugging electronics
+- Do a final walk-through of cupboards, wardrobes, and storage areas
+
+### Settling in
+
+- Make the beds and set up the bathroom first
+- Unpack the kitchen essentials before decorative items
+- Break down empty boxes as you go
+
+A clear list, good labels, and a little patience make moving day feel much more manageable.
